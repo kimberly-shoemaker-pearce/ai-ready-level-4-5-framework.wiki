@@ -18,17 +18,17 @@ This framework teaches a repeatable, scalable method for documenting tasks, proc
 
 The framework is organized into five levels, each representing a deeper layer of clarity:
 
-Level 1 – Strategic Overview
+### Level 1 – Strategic Overview
 Defines the high-level purpose, vision, or service mission.
 
-Level 2 – Process Roadmap
+### Level 2 – Process Roadmap
 Maps the major phases or milestones of a process.
 
-Level 3 – Business Process Map
+### Level 3 – Business Process Map
 Outlines the cross-functional activities or handoffs that define how work flows.
 
-Level 4 – Process Flow Narrative + Process Flow Chart
+### Level 4 – Process Flow Narrative + Process Flow Chart
 Documents the detailed steps of how work is performed by role or system.
 
-Level 5 – Work Instructions
+### Level 5 – Work Instructions
 Provides exact task-level guidance — ready for automation, onboarding, or AI ingestion.
