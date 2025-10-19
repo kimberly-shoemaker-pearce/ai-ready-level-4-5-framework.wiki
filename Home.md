@@ -36,3 +36,11 @@ Provides exact task-level guidance — ready for automation, onboarding, or AI i
 # About the Creator
 
 This framework was designed by Kimberly Shoemaker Pearce, a Process Documentation Architect who specializes in turning clutter into clarity. Her work integrates principles of systems thinking, human-centered design, and practical documentation strategy to help people see, understand, and improve the work they do every day.
+
+# Next Steps
+
+* Upcoming Wiki pages will expand on:
+* How the five levels work together as a process architecture
+* Guidance for creating Level 4 and Level 5 documentation
+* How process documentation lays the foundation for safe and transparent AI enablement
+* Visuals and templates for applying the framework in real-world environments
