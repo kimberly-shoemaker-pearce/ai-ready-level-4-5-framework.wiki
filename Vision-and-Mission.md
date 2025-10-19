@@ -13,4 +13,4 @@ for success. I won't waste my time focusing on companies. My heart tells me to f
 # Mission Statement
 My mission is to teach people how to create their own business process documentation when none has been provided. 
 
-I want workers and small business owners to know they don’t have to wait for permission or depend on a company to give them clarity. I will show them how to write down their own processes, document their tasks, and create the structure they need to succeed. When people understand their work, they perform better, feel calmer, and stop blaming themselves for failures that were never their fault.
+I want workers to know they don’t have to wait for permission or depend on a company to give them clarity. I will show them how to write down their own processes, document their tasks, and create the structure they need to succeed. When people understand their work, they perform better, feel calmer, and stop blaming themselves for failures that were never their fault.
