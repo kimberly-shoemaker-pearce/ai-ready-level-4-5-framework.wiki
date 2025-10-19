@@ -1,5 +1,5 @@
 # Vision Statement
-I have failed in many jobs and I have failed at being a solopreneur / small business owner. The reason I failed in both scenarios is the same — On Day 1 I was not provided with business process documentation that detailed what my role was, what the business processes were, and how to do all the tasks within those processes. I was never provided with the business process documentation. 
+I have failed in many jobs and I have failed at being a solopreneur / small business owner. The reason I failed in both scenarios is the same — on day 1 I was not provided with business process documentation that detailed what my role was, what the business processes were, and how to do all the tasks within those processes. I was never provided with the business process documentation. 
 
 I was set up to fail. So I did. 
 
