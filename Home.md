@@ -35,4 +35,4 @@ Provides exact task-level guidance — ready for automation, onboarding, or AI i
 
 # About the Creator
 
-This framework was designed by Kimberly Shoemaker Pearce, a Process Documentation Architect who specializes in turning unstructured experience into structured process intelligence. Her work integrates principles of systems thinking, human-centered design, and practical documentation strategy to help people see, understand, and improve the work they do every day.
+This framework was designed by Kimberly Shoemaker Pearce, a Process Documentation Architect who specializes in turning clutter into clarity. Her work integrates principles of systems thinking, human-centered design, and practical documentation strategy to help people see, understand, and improve the work they do every day.
