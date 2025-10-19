@@ -32,3 +32,8 @@ Documents the detailed steps of how work is performed by role or system.
 
 ### Level 5 – Work Instructions
 Provides exact task-level guidance — ready for automation, onboarding, or AI ingestion.
+
+# About the Creator
+
+This framework was designed by Kimberly Shoemaker-Pierce, a Process Documentation Architect who specializes in turning unstructured experience into structured process intelligence.
+Her work integrates principles of systems thinking, human-centered design, and practical documentation strategy to help people see, understand, and improve the work they do every day.
