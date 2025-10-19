@@ -11,5 +11,6 @@ I wish I could force employers to invest in business process documentation manag
 for success. I won't waste my time focusing on companies. My heart tells me to focus on the person — the person who has a small business and is not profiting, and the person who has started a new job and is not performing.
 
 # Mission Statement
-My mission is to teach people how to create their own business process documentation when none has been provided. I want workers and small business owners to know they don’t have to wait for permission or depend on a company to give them clarity. I will show them how to write down their own
-processes, document their tasks, and create the structure they need to succeed. When people understand their work, they perform better, feel calmer, and stop blaming themselves for failures that were never their fault.
+My mission is to teach people how to create their own business process documentation when none has been provided. 
+
+I want workers and small business owners to know they don’t have to wait for permission or depend on a company to give them clarity. I will show them how to write down their own processes, document their tasks, and create the structure they need to succeed. When people understand their work, they perform better, feel calmer, and stop blaming themselves for failures that were never their fault.
